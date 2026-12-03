@@ -1,4 +1,4 @@
-![Separate objects coming together into a reusable structure](./cover.jpg)
+![Separate objects coming together into a reusable structure](https://cdn.jsdelivr.net/gh/alcheme-labs/.github@307c37fc7a9124dba746766ceb082343b65ebb67/profile/cover.jpg)
 
 # Alcheme Labs
 
