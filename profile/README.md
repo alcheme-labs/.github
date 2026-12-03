@@ -2,7 +2,13 @@
 
 # Alcheme Labs
 
-We build tools and protocols that help people and AI agents hand off work, see how it was done, and reuse what they learned.
+**We’re looking for the structure of the world.**
+
+We observe the same world from different positions. A model of its structure has to explain why our observations differ, what holds across them, and what evidence would make us revise it.
+
+In our projects, that question takes a concrete form. When people see different parts of the same work, can each of them trace how the result was reached?
+
+[Visit Taiyi’s portfolio](https://new-site-mx7dwsoy.steadycoast9.chatgpt.site/)
 
 ## Featured projects
 
@@ -22,4 +28,4 @@ A lightweight macOS menu bar app for taking screenshots, adding annotations, and
 
 [Alcheme Protocol](https://github.com/alcheme-labs/alcheme-protocol) is an archived exploration of social and knowledge systems on Solana.
 
-[Browse all repositories](https://github.com/orgs/alcheme-labs/repositories) · [Taiyi’s portfolio](https://new-site-mx7dwsoy.steadycoast9.chatgpt.site/)
+[Browse all repositories](https://github.com/orgs/alcheme-labs/repositories)
